@@ -58,10 +58,3 @@ Version 1.3 Planned Updates
 •	Begin linking one screen to Firebase (Habits or Tasks)
 
 
-GitHub Link
-https://github.com/lettyvillarreal/App-Project-Outline
-GitHub Wiki Link
-https://github.com/lettyvillarreal/App-Project-Outline/wiki/Project-Outline 
-Attached file
-README.md downloaded from GitHub
-
